@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#4a2614">
+<title>佛光蔬食｜佛光山・佛陀紀念館</title>
+<meta name="description" content="佛光山與佛陀紀念館的蔬食餐飲：營業時間、公休日、菜單、位置圖和電話。">
+<meta property="og:title" content="佛光蔬食｜佛光山・佛陀紀念館">
+<meta property="og:description" content="營業時間、菜單、位置圖一次看">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fgs-ig.github.io/shushi/">
+<meta property="og:image" content="https://fgs-ig.github.io/shushi/img/hero_bg.jpg">
+<link rel="icon" href="img/logo_brown.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6efe3; --paper:#fffcf6; --ink:#3a2a1d; --sub:#857261; --line:#eadfcd;
+    --brown:#4a2614; --brand:#a5521d; --gold:#c9963f; --cream:#f3e4cf;
+    --ok:#2e7350; --ok-bg:rgba(232,245,236,.92); --off:#a13a2b; --off-bg:rgba(250,232,228,.92);
+    --serif:"Noto Serif TC","Songti TC","STSong","PMingLiU",serif;
+    --sans:"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.55;-webkit-text-size-adjust:100%;
+    background-image:radial-gradient(circle at 1px 1px,rgba(165,82,29,.07) 1px,transparent 0);background-size:18px 18px}
+
+  /* 頁首 */
+  .hero{position:relative;color:#fff;text-align:center;padding:46px 24px 64px;overflow:hidden;
+    background:linear-gradient(180deg,rgba(40,20,8,.35),rgba(60,28,10,.78)),url(img/hero_bg.jpg) 80% 75%/auto 150%}
+  .hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:34px;background:var(--bg);
+    border-radius:50% 50% 0 0/100% 100% 0 0}
+  .logo{display:block;margin:0 auto;width:60px;height:auto;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
+  .eyebrow{font-size:11px;letter-spacing:.38em;color:#f0d9b5;margin:10px 0 4px}
+  .hero h1{font-family:var(--serif);font-size:40px;letter-spacing:.22em;margin:0 0 0 .22em;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+  .title{position:relative;display:inline-block}
+  .seal{position:absolute;top:2px;right:-30px;width:24px;padding:3px 0;background:#b3261e;color:#fbe9d0;text-align:center;
+    font-family:var(--serif);font-size:11px;line-height:1.15;border-radius:3px;transform:rotate(4deg);
+    box-shadow:inset 0 0 0 1.5px #fbe9d0,0 2px 6px rgba(0,0,0,.3);opacity:.92}
+  .hero p{margin:8px 0 0;font-size:15px;color:#f6ead8;letter-spacing:.06em}
+  .stats{position:relative;z-index:1;display:flex;justify-content:center;gap:10px;margin-top:20px;flex-wrap:wrap}
+  .stats span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+    border-radius:999px;padding:5px 14px;font-size:13px}
+  .stats b{color:#ffd99a;font-weight:700}
+
+  /* 篩選列 */
+  .bar{position:sticky;top:0;z-index:5;padding:10px 16px 10px;background:rgba(246,239,227,.88);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(234,223,205,.8)}
+  .tabs{display:flex;max-width:600px;margin:0 auto;background:#ecdfca;border-radius:14px;padding:4px}
+  .tabs button{flex:1;border:0;background:transparent;color:var(--sub);font-size:15px;padding:9px 4px;border-radius:10px;font-family:inherit;cursor:pointer;transition:.2s}
+  .tabs button[aria-pressed="true"]{background:var(--paper);color:var(--brand);font-weight:700;box-shadow:0 1px 4px rgba(74,38,20,.15)}
+  .today{max-width:600px;margin:8px auto 0;display:flex;align-items:center;justify-content:space-between;font-size:14px;color:var(--sub)}
+  .switch{display:flex;align-items:center;gap:8px;color:var(--ink);cursor:pointer;user-select:none}
+  .switch input{position:absolute;opacity:0;pointer-events:none}
+  .switch i{width:40px;height:24px;border-radius:999px;background:#d9cbb4;position:relative;transition:.2s}
+  .switch i::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:.2s}
+  .switch input:checked + i{background:var(--ok)}
+  .switch input:checked + i::after{left:19px}
+  .switch input:focus-visible + i{outline:2px solid var(--brand);outline-offset:2px}
+
+  main{max-width:600px;margin:0 auto;padding:4px 16px 16px}
+  .sec{display:flex;align-items:flex-end;gap:12px;margin:26px 4px 14px}
+  .sec h2{font-family:var(--serif);font-size:24px;color:var(--brown);margin:0;letter-spacing:.08em;line-height:1.2}
+  .sec h2 small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.3em;color:var(--gold);font-weight:600;margin-bottom:2px}
+  .sec .rule{flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin-bottom:8px}
+  .sec .n{font-size:13px;color:var(--sub);margin-bottom:3px}
+
+  /* 卡片 */
+  .card{background:var(--paper);border-radius:20px;overflow:hidden;margin-bottom:18px;
+    box-shadow:0 1px 2px rgba(74,38,20,.06),0 8px 24px -12px rgba(74,38,20,.25);
+    animation:up .5s ease both;animation-delay:calc(var(--i)*60ms)}
+  @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){.card{animation:none}html{scroll-behavior:auto}}
+  .media{position:relative;aspect-ratio:16/10;background:var(--cream)}
+  .media img{width:100%;height:100%;object-fit:cover;display:block}
+  .media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(30,14,4,.72))}
+  .media h3{position:absolute;left:18px;right:18px;bottom:14px;margin:0;z-index:1;color:#fff;font-family:var(--serif);
+    font-size:24px;letter-spacing:.06em;text-shadow:0 2px 8px rgba(0,0,0,.4)}
+  .media .place{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.12em;color:#f3dcb8;margin-bottom:2px;font-weight:400}
+  .badge{position:absolute;top:12px;right:12px;z-index:1;font-size:13px;font-weight:700;padding:5px 12px;border-radius:999px;
+    display:flex;align-items:center;gap:6px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+  .badge::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+  .badge.open{background:var(--ok-bg);color:var(--ok)}
+  .badge.closed{background:var(--off-bg);color:var(--off)}
+  .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(circle at 30% 20%,#f8e9d2,#e4c39b);color:rgba(165,82,29,.18)}
+  .ph img{width:24%;height:auto;opacity:.22}
+  .ph em{position:absolute;top:14px;left:16px;font-style:normal;font-size:11px;letter-spacing:.15em;color:var(--brand);
+    background:rgba(255,252,246,.7);padding:3px 10px;border-radius:999px}
+  .info{padding:16px 18px 18px}
+  .row{display:flex;gap:12px;align-items:flex-start;font-size:15px;padding:7px 0;border-bottom:1px dashed var(--line)}
+  .row:last-of-type{border-bottom:0}
+  .row svg{flex:none;width:18px;height:18px;color:var(--gold);margin-top:3px}
+  .row .k{flex:none;width:2.6em;color:var(--sub);font-size:14px;padding-top:1px}
+  .row .v{flex:1}
+  .chip{display:inline-block;font-size:12px;color:var(--brand);background:var(--cream);border-radius:6px;padding:1px 7px;margin-right:6px}
+  .btns{display:flex;gap:10px;margin-top:14px}
+  .btns a,.btns button{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;font-size:15px;font-weight:600;
+    padding:12px 6px;border-radius:14px;font-family:inherit;cursor:pointer;transition:transform .15s}
+  .btns a:active,.btns button:active{transform:scale(.97)}
+  .btns svg{width:18px;height:18px}
+  .menu{background:linear-gradient(135deg,#b25d24,#8a3f12);color:#fff;border:0;box-shadow:0 4px 12px -4px rgba(138,63,18,.6)}
+  .call{background:transparent;color:var(--brand);border:1.5px solid #dcc3a3}
+  .lineoa{display:block;margin-top:10px;text-align:center;text-decoration:none;font-size:15px;font-weight:600;padding:11px 6px;border-radius:14px;background:#06c755;color:#fff}
+  .empty{display:none;text-align:center;color:var(--sub);padding:40px 0}
+
+  footer{text-align:center;color:var(--sub);font-size:13px;padding:10px 24px 44px;max-width:600px;margin:0 auto}
+  footer .logo{width:42px;filter:none;opacity:.85;margin-bottom:6px}
+  footer p{margin:4px 0}
+  footer .tel{margin-top:12px;display:inline-flex;flex-direction:column;gap:2px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 18px;color:var(--ink)}
+
+  /* 菜單／位置圖 */
+  .viewer{position:fixed;inset:0;background:var(--bg);z-index:20;display:none;flex-direction:column}
+  .viewer.on{display:flex;animation:fade .2s ease}
+  @keyframes fade{from{opacity:0}}
+  .vtop{display:flex;align-items:center;gap:10px;padding:10px 14px;background:var(--paper);border-bottom:1px solid var(--line)}
+  .vtop h2{flex:1;min-width:0;margin:0;font-family:var(--serif);font-size:19px;line-height:1.3;color:var(--brown)}
+  .vtop h2 small{display:block;font-family:var(--sans);font-size:12px;font-weight:400;color:var(--sub)}
+  .vtop #vclose{flex:none;width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:50%;background:var(--cream);color:var(--brown);cursor:pointer}
+  .vtop #vclose svg{width:20px;height:20px}
+  .vtabs{flex:none;display:flex;background:var(--cream);border-radius:12px;padding:3px}
+  .vtabs button{border:0;background:none;font:600 15px var(--sans);color:var(--sub);padding:9px 12px;border-radius:9px;cursor:pointer}
+  .vtabs button[aria-pressed=true]{background:var(--paper);color:var(--brand);box-shadow:0 1px 4px rgba(74,38,20,.16)}
+  .viewer [hidden]{display:none!important}
+  .vscroll{flex:1;overflow:auto;padding:12px 10px 28px;-webkit-overflow-scrolling:touch}
+  .vscroll img{width:100%;max-width:900px;margin:0 auto;display:block;border-radius:10px;box-shadow:0 2px 12px rgba(74,38,20,.12)}
+  .vmap{flex:1;min-height:0;display:flex;flex-direction:column}
+  .stage{position:relative;flex:1;min-height:0;overflow:hidden;background:#b9d3c6;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+  .stage>img{position:absolute;left:0;top:0;max-width:none;pointer-events:none}
+  .dot{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;padding:0;border:0;background:none;cursor:pointer}
+  .dot::before{content:"";position:absolute;inset:13px;border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 1px 5px rgba(40,20,8,.5)}
+  .pin{position:absolute;pointer-events:none;z-index:2}
+  .pin svg{position:absolute;left:-23px;top:-58px;width:46px;height:58px;filter:drop-shadow(0 4px 5px rgba(40,20,8,.4))}
+  .pin i{position:absolute;left:-15px;top:-15px;width:30px;height:30px;border-radius:50%;background:rgba(165,82,29,.45);animation:pulse 1.8s ease-out infinite}
+  .pin b{position:absolute;top:9px;left:0;transform:translateX(-50%);white-space:nowrap;background:var(--brown);color:#fff;font-size:14px;padding:4px 11px;border-radius:999px;box-shadow:0 2px 6px rgba(40,20,8,.35)}
+  .pin.up b{top:auto;bottom:64px}
+  @keyframes pulse{from{transform:scale(.4);opacity:1}to{transform:scale(1.9);opacity:0}}
+  .zoom{position:absolute;right:12px;bottom:12px;z-index:3;display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:var(--paper);box-shadow:0 2px 10px rgba(40,20,8,.28)}
+  .zoom button{width:46px;height:46px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--brown);font:600 22px/1 var(--sans);cursor:pointer}
+  .zoom button:last-child{border:0;font-size:14px}
+  .place-card{background:var(--paper);border-radius:20px 20px 0 0;margin-top:-16px;position:relative;z-index:4;padding:14px 16px calc(16px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(74,38,20,.14)}
+  .pc{display:flex;gap:12px;align-items:center;max-width:640px;margin:0 auto}
+  .pc img{flex:none;width:96px;height:72px;object-fit:cover;border-radius:12px}
+  .pc p{margin:0;font-size:14px;color:var(--sub)}
+  .pc .st{font-weight:600;font-size:15px}.st.open{color:var(--ok)}.st.closed{color:var(--off)}
+  .pc .hr{color:var(--ink);font-size:15px}
+  .same{max-width:640px;margin:10px auto 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--sub)}
+  .same button{border:1px solid #dcc3a3;background:none;color:var(--brand);border-radius:999px;font:600 13px var(--sans);padding:8px 12px;cursor:pointer}
+  .place-card .btns{max-width:640px;margin:12px auto 0}
+  .stage{padding-bottom:16px}
+  .zoom{bottom:28px}
+  .card .btns{gap:8px}
+  .mapb{background:var(--cream)!important;color:var(--brown)!important;border:0}
+  @media (prefers-reduced-motion:reduce){.pin i{animation:none;opacity:.5}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-lotus" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round">
+    <path d="M32 10c6 7 8 15 6 26-2 4-4 6-6 7-2-1-4-3-6-7-2-11 0-19 6-26z"/>
+    <path d="M26 36c-5-6-11-9-18-9 0 8 5 16 14 18 4 1 7 0 10-2"/>
+    <path d="M38 36c5-6 11-9 18-9 0 8-5 16-14 18-4 1-7 0-10-2"/>
+    <path d="M10 50c7 3 15 4 22 4s15-1 22-4"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 21.5C10.5 17 5 14 5 9a7 7 0 0 1 14 0c0 5-5.500 8-7 12.500z"/><circle cx="12" cy="9" r="2.500"/></g></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 4h11l3 3v13H5z"/><path d="M8.5 10h7M8.5 14h7M8.5 18h4"/></g></symbol>
+</svg>
+
+
+<header class="hero">
+  <img class="logo" src="img/logo_light.png" alt="佛光山">
+  <div class="eyebrow">FO GUANG VEGETARIAN</div>
+  <div class="title"><h1>佛光蔬食</h1><span class="seal" aria-hidden="true">素<br>齋</span></div>
+  <p>佛光山・佛陀紀念館 蔬食餐飲</p>
+  <div class="stats">
+    <span><b id="shopN"></b> 家店</span>
+    <span>今天星期<b id="wd"></b></span>
+    <span>今天 <b id="openN"></b> 家有開</span>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="tabs" role="group" aria-label="地點">
+    <button data-area="all" aria-pressed="true">全部</button>
+    <button data-area="fgs" aria-pressed="false">佛光山</button>
+    <button data-area="bm" aria-pressed="false">佛陀紀念館</button>
+  </div>
+  <div class="today">
+    <span>點「位置圖」看餐廳在哪裡</span>
+    <label class="switch"><input type="checkbox" id="onlyOpen"><i></i>只看今天有開</label>
+  </div>
+</div>
+
+<main id="list"></main>
+<p class="empty" id="empty">這個地點今天沒有營業的店家</p>
+
+<footer>
+  <img class="logo" src="img/logo_brown.png" alt="佛光山">
+  <p>營業時間以現場公告為準，遇法會活動可能調整。</p>
+  <p>此處僅提供查詢，無訂餐、訂位服務。</p>
+  <div class="tel"><span>佛光山總機 07-656-1921</span><span>佛陀紀念館總機 07-656-3033</span></div>
+</footer>
+
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="vtitle" aria-hidden="true">
+  <div class="vtop">
+    <button id="vclose" aria-label="返回"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <h2 id="vtitle"></h2>
+    <div class="vtabs" id="vtabs"><button data-tab="menu">菜單</button><button data-tab="map">位置圖</button></div>
+  </div>
+  <div class="vscroll" id="vmenu"><img id="vimg" alt=""></div>
+  <div class="vmap" id="vmap">
+    <div class="stage" id="stage"><img id="mapimg" src="" alt="佛光山與佛陀紀念館地圖" draggable="false"><div id="marks"></div>
+      <div class="zoom"><button data-z="in" aria-label="放大">＋</button><button data-z="out" aria-label="縮小">－</button><button data-z="all">全圖</button></div>
+    </div>
+    <div class="place-card" id="pcard"></div>
+  </div>
+</div>
+
+<script>
+// 星期：0=日 1=一 … 6=六
+const AREA = {
+  fgs:{name:'佛光山', en:'FO GUANG SHAN MONASTERY', tel:'07-656-1921'},
+  bm:{name:'佛陀紀念館', en:'BUDDHA MUSEUM', tel:'07-656-3033'}
+};
+const SHOPS = [
+  {area:'fgs', name:'香光亭滴水坊', photo:'xiangguang', hours:['08:00–17:00'], closed:[4], ext:'6101', menu:'only_xiangguang'},
+  {area:'fgs', name:'傳燈樓滴水坊', photo:'chuandeng', hours:['11:00–19:00'], closed:[3], ext:'3188', menu:'only_chuandeng'},
+  {area:'fgs', name:'登雲路餐廳', photo:'dengyun', hours:['09:30–18:30'], closed:[], ext:'6682', menu:'only_dengyun'},
+  {area:'fgs', name:'香花迎滴水坊', photo:'xianghua', hours:['10:00–19:00','18:30 最後點餐'], closed:[4], closedNote:'活動期間無休', ext:'6691', menu:'only_xianghua'},
+  {area:'fgs', name:'佛光緣美術館滴水坊', photo:'meishu', hours:['09:00–17:00'], closed:[], ext:'1435', menu:'only_meishu'},
+  {area:'fgs', name:'兜率天', place:'頭山門旁', photo:'tusita', hours:['08:00–20:00'], closed:[], ext:'6616', note:'素食便利商店：泡麵、麵包、飲料、冰品、生活用品', nav:'兜率天生活天堂'},
+  {area:'bm', name:'禮敬大廳滴水坊', photo:'lijing', hours:[['平日','11:00–14:30、15:30–17:30'],['假日','11:00–14:30、16:30–18:30']], closed:[2], ext:'4018', menu:'only_lijing'},
+  {area:'bm', name:'百味軒自助餐廳', place:'禮敬大廳二樓', photo:'baiwei', hours:[['平日','11:00–13:00'],['假日','10:30–14:00']], closed:[2], ext:'4023'},
+  {area:'bm', name:'禪悅齋 合菜圓桌', place:'禮敬大廳二樓', photo:'chanyue', hours:[['平日','11:00–13:00'],['假日','10:30–14:00'],'歡迎團體預約'], closed:[2], ext:'4021'},
+  {area:'bm', name:'雙閣樓滴水坊', photo:'shuangge', hours:['11:00–17:00'], closed:[2], ext:'4335', menu:'only_shuangge'},
+  {area:'bm', name:'佛光一滴', photo:'yidi', hours:['11:00–17:00'], closed:[2], ext:'4300', menu:'only_yidi'},
+  {area:'bm', name:'小品店', photo:'xiaopin', hours:[['平日','11:00–17:30'],['假日','11:00–18:30']], closed:[2], ext:'4358', menu:'only_xiaopin'},
+  {area:'bm', name:'桃花緣小吃部', photo:'taohua', hours:[['週一、四、五','11:00–17:30'],['週六、日','11:00–18:30']], openDays:[1,4,5,6,0], line:'https://line.me/R/ti/p/@055xaziv', ext:'4350', menu:'only_taohua'},
+  {area:'bm', name:'解脫小吃部', photo:'jietuo', hours:['僅週六、日營業'], openDays:[6,0], ext:'4069', menu:'only_jietuo'},
+  {area:'bm', name:'樟樹林滴水坊', photo:'zhangshulin', hours:['11:00–15:00'], closed:[2], ext:'4062', menu:'only_zhangshulin'},
+];
+const WD = '日一二三四五六';
+const today = new Date().getDay();
+
+const status = s => s.openDays ? (s.openDays.includes(today) ? 'open' : 'closed')
+                  : s.closed ? (s.closed.includes(today) ? 'closed' : 'open') : 'unknown';
+function closedText(s){
+  if (s.openDays) return '週' + [1,2,3,4,5,6,0].filter(d=>!s.openDays.includes(d)).map(d=>WD[d]).join('、');
+  if (s.closed && !s.closed.length) return '無公休';
+  if (s.closed) return '週' + s.closed.map(d=>WD[d]).join('、') + (s.closedNote ? `<br><span class="chip">${s.closedNote}</span>` : '');
+  return null;
+}
+const telOf = s => s.tel || AREA[s.area].tel;
+const telText = s => s.tel ? s.tel : AREA[s.area].tel + (s.ext ? ' 轉 '+s.ext : '（總機）');
+const icon = id => `<svg><use href="#i-${id}"/></svg>`;
+function card(s, i){
+  const st = status(s);
+  const badge = st==='open' ? '<span class="badge open">今天有開</span>'
+              : st==='closed' ? '<span class="badge closed">今天公休</span>' : '';
+  const media = !s.noPhoto ? `<img src="img/photo_${s.photo}.jpg" alt="" loading="lazy">`
+              : `<div class="ph"><em>照片準備中</em><img src="img/logo_brown.png" alt=""></div>`;
+  const hours = s.hours.map(h => Array.isArray(h) ? `<span class="chip">${h[0]}</span>${h[1]}` : h).join('<br>');
+  const ct = closedText(s);
+  const tel = telOf(s).replace(/-/g,'');
+  return `<article class="card" style="--i:${i}">
+    <div class="media">${media}${badge}<h3><span class="place">${AREA[s.area].name}${s.place?'・'+s.place:''}</span>${s.name}</h3></div>
+    <div class="info">
+      <div class="row">${icon('clock')}<span class="k">時間</span><span class="v">${hours}</span></div>
+      ${ct ? `<div class="row">${icon('cal')}<span class="k">公休</span><span class="v">${ct}</span></div>` : ''}
+      <div class="row">${icon('phone')}<span class="k">電話</span><span class="v">${telText(s)}</span></div>
+      ${s.note ? `<div class="row">${icon('menu')}<span class="k">販售</span><span class="v">${s.note}</span></div>` : ''}
+      <div class="btns">
+        ${s.menu ? `<button class="menu" data-open="menu" data-shop="${s.photo}">${icon('menu')}菜單</button>` : ''}
+        <button class="mapb" data-open="map" data-shop="${s.photo}">${icon('pin')}位置圖</button>
+        <a class="call" href="tel:${tel}${s.ext?','+s.ext:''}">${icon('phone')}打電話</a>
+      </div>
+      ${s.line ? `<a class="lineoa" href="${s.line}">加入桃花緣 LINE</a>` : ''}
+    </div></article>`;
+}
+let area = 'all';
+function render(){
+  const only = document.getElementById('onlyOpen').checked;
+  let html = '', n = 0, k = 0;
+  for (const a of ['fgs','bm']){
+    if (area!=='all' && area!==a) continue;
+    const list = SHOPS.filter(s=>s.area===a && (!only || status(s)==='open'));
+    if (!list.length) continue;
+    n += list.length;
+    html += `<div class="sec"><h2><small>${AREA[a].en}</small>${AREA[a].name}</h2><span class="rule"></span><span class="n">${list.length} 家</span></div>`
+          + list.map(s=>card(s, k++)).join('');
+  }
+  document.getElementById('list').innerHTML = html;
+  document.getElementById('empty').style.display = n ? 'none' : 'block';
+}
+document.getElementById('wd').textContent = WD[today];
+document.getElementById('shopN').textContent = SHOPS.length;
+document.getElementById('openN').textContent = SHOPS.filter(s=>status(s)==='open').length;
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  area = b.dataset.area;
+  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed', x===b));
+  render();
+});
+document.getElementById('onlyOpen').onchange = render;
+// ── 菜單／位置圖 ──
+// 各店在地圖上的位置（佔地圖寬、高的比例），照原本各店位置圖的圖釘
+const POS = {
+  yidi:[59,38], meishu:[131,195], chuandeng:[231,200], xiaopin:[198,125], taohua:[208,119], zhangshulin:[125,35],
+  dengyun:[212,173], lijing:[194,88], jietuo:[163,95], shuangge:[155,45], xiangguang:[133,300], xianghua:[195,174],
+  baiwei:[194,88], chanyue:[194,88]
+};
+const MW = 1932, MH = 2240;
+for (const k in POS) POS[k] = [(POS[k][0]*6.667-4)/MW, (POS[k][1]*6.657-46)/MH];
+POS.tusita = [1304/MW, 2150/MH];
+const $ = id => document.getElementById(id);
+const V = $('viewer'), stage = $('stage');
+let cur = null, tab = 'map', view = {s:1,x:0,y:0}, raf = 0;
+const samePos = (a,b) => POS[a][0]===POS[b][0] && POS[a][1]===POS[b][1];
+const fit = () => Math.min(stage.clientWidth/MW, stage.clientHeight/MH);
+function clamp(v){
+  const W = stage.clientWidth, H = stage.clientHeight;
+  v.s = Math.min(Math.max(v.s, fit()), 1.6);
+  const w = MW*v.s, h = MH*v.s;
+  v.x = w<=W ? (W-w)/2 : Math.min(0, Math.max(W-w, v.x));
+  const pad = Math.max(0, stage.getBoundingClientRect().bottom - $('pcard').getBoundingClientRect().top);  // 資訊欄蓋住的高度
+  v.y = h<=H ? (H-h)/2 : Math.min(0, Math.max(H-h-pad, v.y));
+  return v;
+}
+function draw(){
+  const m = $('mapimg');
+  m.style.width = MW*view.s+'px'; m.style.transform = `translate(${view.x}px,${view.y}px)`;
+  for (const e of $('marks').children){
+    const p = POS[e.dataset.k];
+    e.style.left = view.x+p[0]*MW*view.s+'px'; e.style.top = view.y+p[1]*MH*view.s+'px';
+  }
+  // 店名靠近邊緣時往內移，避免被切掉
+  const b = $('marks').querySelector('.pin b');
+  if (b){ const x = parseFloat(b.parentNode.style.left), h = b.offsetWidth/2+8;
+    b.style.left = (x<0 || x>stage.clientWidth ? 0 : Math.max(h-x, Math.min(0, stage.clientWidth-h-x)))+'px'; }
+}
+function go(to){
+  cancelAnimationFrame(raf); clamp(to);
+  if (matchMedia('(prefers-reduced-motion:reduce)').matches){ view = to; draw(); return; }
+  const from = {...view}, t0 = performance.now();
+  (function step(t){
+    const k = Math.min(1, Math.max(0,(t-t0)/380)), e = 1-Math.pow(1-k,3);
+    view = {s:from.s+(to.s-from.s)*e, x:from.x+(to.x-from.x)*e, y:from.y+(to.y-from.y)*e};
+    draw(); if (k<1) raf = requestAnimationFrame(step);
+  })(t0);
+}
+function zoomAt(f, cx, cy, anim){
+  const s = Math.min(Math.max(view.s*f, fit()), 1.6), r = s/view.s;
+  const to = {s, x:cx-(cx-view.x)*r, y:cy-(cy-view.y)*r};
+  if (anim) go(to); else { cancelAnimationFrame(raf); view = clamp(to); draw(); }
+}
+function focusShop(anim){
+  const p = POS[cur.photo], W = stage.clientWidth, H = stage.clientHeight, s = Math.max(.52, fit());
+  const to = {s, x:W/2-p[0]*MW*s, y:H*.52-p[1]*MH*s};
+  if (anim) go(to); else { cancelAnimationFrame(raf); view = clamp(to); draw(); }
+}
+function marks(){
+  const seen = [];
+  const dots = SHOPS.filter(s=>{
+    if (samePos(s.photo,cur.photo) || seen.some(k=>samePos(k,s.photo))) return false;
+    seen.push(s.photo); return true;
+  }).map(s=>`<button class="dot" data-k="${s.photo}" data-go="${s.photo}" aria-label="${s.name}"></button>`).join('');
+  $('marks').innerHTML = dots + `<div class="pin${cur.photo==='tusita'?' up':''}" data-k="${cur.photo}"><i></i>
+    <svg viewBox="0 0 46 58"><path d="M23 57C18 46 3 37 3 22a20 20 0 0 1 40 0c0 15-15 24-20 35z" fill="#a5521d" stroke="#fff" stroke-width="2.5"/><circle cx="23" cy="22" r="13" fill="#fffcf6"/><path d="M18.5 14v5.5a2.6 2.6 0 0 0 5.2 0V14M21.1 14v16M27.6 30V14c-2.4 1.6-3 5-2.6 8.6h2.6" fill="none" stroke="#a5521d" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <b>${cur.name}</b></div>`;
+}
+function placeCard(){
+  const s = cur, st = status(s), a = AREA[s.area];
+  const same = SHOPS.filter(o=>o!==s && samePos(o.photo,s.photo));
+  const hr = s.hours.map(h=>Array.isArray(h)?`${h[0]} ${h[1]}`:h).join('<br>');
+  $('pcard').innerHTML = `<div class="pc">${s.noPhoto?'':`<img src="img/photo_${s.photo}.jpg" alt="">`}<div>
+      <p class="st ${st}">${st==='open'?'今天有開':st==='closed'?'今天公休':'營業時間'}</p><p class="hr">${hr}</p></div></div>
+    ${same.length?`<div class="same">同一棟還有 ${same.map(o=>`<button data-go="${o.photo}">${o.name}</button>`).join('')}</div>`:''}
+    <div class="btns"><a class="menu" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(s.nav ? s.nav : s.area==='bm'?'佛光山佛陀紀念館':'佛光山寺')}">導航到${s.nav ? s.name : a.name}</a>
+    <a class="call" href="tel:${telOf(s).replace(/-/g,'')}${s.ext?','+s.ext:''}">${icon('phone')}打電話</a></div>`;
+}
+function show(key, t, anim){
+  cur = SHOPS.find(s=>s.photo===key); tab = cur.menu ? t : 'map';
+  $('vtitle').innerHTML = `<small>${AREA[cur.area].name}${cur.place?'・'+cur.place:''}</small>${cur.name}`;
+  $('vtabs').hidden = !cur.menu;
+  $('vtabs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.tab===tab));
+  $('vmenu').hidden = tab!=='menu'; $('vmap').hidden = tab!=='map';
+  if (tab==='menu'){ $('vimg').src = `img/${cur.menu}.jpg`; $('vimg').alt = cur.name+' 菜單'; $('vmenu').scrollTop = 0; }
+  else { if (!$('mapimg').getAttribute('src')) $('mapimg').src = 'img/map.webp?v=12'; placeCard(); marks(); focusShop(anim); }
+}
+$('list').onclick = e=>{
+  const b = e.target.closest('[data-open]'); if(!b) return;
+  V.classList.add('on'); V.setAttribute('aria-hidden','false'); document.body.style.overflow = 'hidden';
+  history.pushState({v:1}, '');          // 手機按「上一頁」會回到店家清單
+  show(b.dataset.shop, b.dataset.open); $('vclose').focus();
+};
+const hide = ()=>{ V.classList.remove('on'); V.setAttribute('aria-hidden','true'); document.body.style.overflow = ''; };
+addEventListener('popstate', hide);
+$('vclose').onclick = ()=> history.state && history.state.v ? history.back() : hide();
+addEventListener('keydown', e=>{ if (e.key==='Escape' && V.classList.contains('on')) $('vclose').click(); });
+addEventListener('resize', ()=>{ if (V.classList.contains('on') && tab==='map') focusShop(); });
+$('vtabs').onclick = e=>{ const b = e.target.closest('[data-tab]'); if (b) show(cur.photo, b.dataset.tab); };
+$('vmap').addEventListener('click', e=>{
+  const g = e.target.closest('[data-go]'), z = e.target.closest('[data-z]');
+  if (g) show(g.dataset.go, 'map', true);
+  if (z){ const W = stage.clientWidth/2, H = stage.clientHeight/2;
+    z.dataset.z==='all' ? go({s:fit(),x:0,y:0}) : zoomAt(z.dataset.z==='in'?1.5:1/1.5, W, H, true); }
+});
+// 單指拖曳、兩指縮放、滑鼠滾輪
+const pts = new Map();
+stage.addEventListener('pointerdown', e=>{ if (e.target.closest('button')) return; stage.setPointerCapture(e.pointerId); pts.set(e.pointerId,[e.clientX,e.clientY]); cancelAnimationFrame(raf); });
+stage.addEventListener('pointermove', e=>{
+  if (!pts.has(e.pointerId)) return;
+  const old = [...pts.values()].map(p=>[...p]); pts.set(e.pointerId,[e.clientX,e.clientY]); const now = [...pts.values()];
+  if (now.length===1){ view.x += now[0][0]-old[0][0]; view.y += now[0][1]-old[0][1]; clamp(view); draw(); }
+  else { const d = p=>Math.hypot(p[0][0]-p[1][0],p[0][1]-p[1][1]), c = p=>[(p[0][0]+p[1][0])/2,(p[0][1]+p[1][1])/2];
+    const r = stage.getBoundingClientRect(), a = c(old), b = c(now);
+    view.x += b[0]-a[0]; view.y += b[1]-a[1]; zoomAt(d(now)/(d(old)||1), b[0]-r.left, b[1]-r.top); }
+});
+for (const t of ['pointerup','pointercancel']) stage.addEventListener(t, e=>pts.delete(e.pointerId));
+stage.addEventListener('wheel', e=>{ e.preventDefault(); const r = stage.getBoundingClientRect(); zoomAt(e.deltaY<0?1.15:1/1.15, e.clientX-r.left, e.clientY-r.top); }, {passive:false});
+render();
+</script>
+</body>
+</html>
