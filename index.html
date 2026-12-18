@@ -390,7 +390,7 @@ function show(key, t, anim){
   $('vtabs').hidden = !cur.menu;
   $('vtabs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.tab===tab));
   $('vmenu').hidden = tab!=='menu'; $('vmap').hidden = tab!=='map';
-  if (tab==='menu'){ $('vimg').src = `img/${cur.menu}.jpg`; $('vimg').alt = cur.name+' 菜單'; $('vmenu').scrollTop = 0; }
+  if (tab==='menu'){ $('vimg').src = `img/${cur.menu}.jpg?v=3`; $('vimg').alt = cur.name+' 菜單'; $('vmenu').scrollTop = 0; }
   else { if (!$('mapimg').getAttribute('src')) $('mapimg').src = 'img/map.webp?v=12'; placeCard(); marks(); focusShop(anim); }
 }
 $('list').onclick = e=>{
