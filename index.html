@@ -129,6 +129,9 @@
   .viewer [hidden]{display:none!important}
   .vscroll{flex:1;overflow:auto;padding:12px 10px 28px;-webkit-overflow-scrolling:touch}
   .vscroll img{width:100%;max-width:900px;margin:0 auto;display:block;border-radius:10px;box-shadow:0 2px 12px rgba(74,38,20,.12)}
+  .take{max-width:900px;margin:0 auto 12px;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:10px 14px}
+  .take b{display:block;color:var(--brown);font-size:15px;margin-bottom:2px}
+  .take span{display:inline-block;margin-right:14px;font-size:14px;color:var(--ink)}
   .vmap{flex:1;min-height:0;display:flex;flex-direction:column}
   .stage{position:relative;flex:1;min-height:0;overflow:hidden;background:#b9d3c6;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
   .stage>img{position:absolute;left:0;top:0;max-width:none;pointer-events:none}
@@ -214,7 +217,7 @@
     <h2 id="vtitle"></h2>
     <div class="vtabs" id="vtabs"><button data-tab="menu">菜單</button><button data-tab="map">位置圖</button></div>
   </div>
-  <div class="vscroll" id="vmenu"><img id="vimg" alt=""></div>
+  <div class="vscroll" id="vmenu"><div class="take" id="take"><b>外帶請加購</b><span>免洗杯／盒／盤 每個 3 元</span><span>免洗湯匙／叉子 每支 1 元</span><span>塑膠提袋 每個 1 元</span></div><img id="vimg" alt=""></div>
   <div class="vmap" id="vmap">
     <div class="stage" id="stage"><img id="mapimg" src="" alt="佛光山與佛陀紀念館地圖" draggable="false"><div id="marks"></div>
       <div class="zoom"><button data-z="in" aria-label="放大">＋</button><button data-z="out" aria-label="縮小">－</button><button data-z="all">全圖</button></div>
@@ -246,6 +249,8 @@ const SHOPS = [
   {area:'bm', name:'解脫小吃部', photo:'jietuo', hours:['僅週六、日營業'], openDays:[6,0], ext:'4069', menu:'only_jietuo'},
   {area:'bm', name:'樟樹林滴水坊', photo:'zhangshulin', hours:['11:00–15:00'], closed:[2], ext:'4062', menu:'only_zhangshulin'},
 ];
+// 外帶要加購餐具的店
+const TAKE = ['chuandeng','lijing','xiaopin'];
 const WD = '日一二三四五六';
 const today = new Date().getDay();
 
@@ -390,7 +395,7 @@ function show(key, t, anim){
   $('vtabs').hidden = !cur.menu;
   $('vtabs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.tab===tab));
   $('vmenu').hidden = tab!=='menu'; $('vmap').hidden = tab!=='map';
-  if (tab==='menu'){ $('vimg').src = `img/${cur.menu}.jpg?v=4`; $('vimg').alt = cur.name+' 菜單'; $('vmenu').scrollTop = 0; }
+  if (tab==='menu'){ $('vimg').src = `img/${cur.menu}.jpg?v=4`; $('vimg').alt = cur.name+' 菜單'; $('take').hidden = !TAKE.includes(cur.photo); $('vmenu').scrollTop = 0; }
   else { if (!$('mapimg').getAttribute('src')) $('mapimg').src = 'img/map.webp?v=12'; placeCard(); marks(); focusShop(anim); }
 }
 $('list').onclick = e=>{
